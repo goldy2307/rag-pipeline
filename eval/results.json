@@ -1,0 +1,116 @@
+[
+  {
+    "embedder": "hash-word",
+    "strategy": "fixed",
+    "size": 200,
+    "overlap": 30,
+    "k": 4,
+    "recall_at_k": 0.929,
+    "mrr": 0.798,
+    "span_accuracy": 0.857,
+    "failures": [
+      "q04"
+    ]
+  },
+  {
+    "embedder": "hash-word",
+    "strategy": "fixed",
+    "size": 400,
+    "overlap": 60,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.863,
+    "span_accuracy": 0.857,
+    "failures": []
+  },
+  {
+    "embedder": "hash-word",
+    "strategy": "fixed",
+    "size": 800,
+    "overlap": 100,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.917,
+    "span_accuracy": 0.857,
+    "failures": []
+  },
+  {
+    "embedder": "hash-word",
+    "strategy": "sentence",
+    "size": 400,
+    "overlap": 0,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.946,
+    "span_accuracy": 0.857,
+    "failures": []
+  },
+  {
+    "embedder": "hash-word",
+    "strategy": "paragraph",
+    "size": 400,
+    "overlap": 0,
+    "k": 4,
+    "recall_at_k": 0.929,
+    "mrr": 0.929,
+    "span_accuracy": 0.857,
+    "failures": [
+      "q04"
+    ]
+  },
+  {
+    "embedder": "hash-char",
+    "strategy": "fixed",
+    "size": 200,
+    "overlap": 30,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.893,
+    "span_accuracy": 0.929,
+    "failures": []
+  },
+  {
+    "embedder": "hash-char",
+    "strategy": "fixed",
+    "size": 400,
+    "overlap": 60,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.964,
+    "span_accuracy": 0.929,
+    "failures": []
+  },
+  {
+    "embedder": "hash-char",
+    "strategy": "fixed",
+    "size": 800,
+    "overlap": 100,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.964,
+    "span_accuracy": 0.929,
+    "failures": []
+  },
+  {
+    "embedder": "hash-char",
+    "strategy": "sentence",
+    "size": 400,
+    "overlap": 0,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.964,
+    "span_accuracy": 0.929,
+    "failures": []
+  },
+  {
+    "embedder": "hash-char",
+    "strategy": "paragraph",
+    "size": 400,
+    "overlap": 0,
+    "k": 4,
+    "recall_at_k": 1.0,
+    "mrr": 0.964,
+    "span_accuracy": 0.929,
+    "failures": []
+  }
+]

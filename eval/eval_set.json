@@ -1,0 +1,16 @@
+[
+  {"id": "q01", "question": "How many days per week can I work remotely?", "doc_id": "remote_work_policy", "must_contain": "three days per week"},
+  {"id": "q02", "question": "Which days must teams be in the office?", "doc_id": "remote_work_policy", "must_contain": "Tuesdays and Wednesdays"},
+  {"id": "q03", "question": "How much is the home office stipend for new remote employees?", "doc_id": "remote_work_policy", "must_contain": "600 dollars"},
+  {"id": "q04", "question": "How many days can I work from abroad each year?", "doc_id": "remote_work_policy", "must_contain": "20 days"},
+  {"id": "q05", "question": "What is the deadline to submit expenses?", "doc_id": "expense_policy", "must_contain": "within 30 days"},
+  {"id": "q06", "question": "What is the hotel cost limit per night in major cities?", "doc_id": "expense_policy", "must_contain": "220 dollars"},
+  {"id": "q07", "question": "What is the daily meal allowance when travelling?", "doc_id": "expense_policy", "must_contain": "70 dollars"},
+  {"id": "q08", "question": "How long must a password be and how often is it changed?", "doc_id": "security_handbook", "must_contain": "14 characters"},
+  {"id": "q09", "question": "When must a lost laptop be reported?", "doc_id": "security_handbook", "must_contain": "within one hour"},
+  {"id": "q10", "question": "Where may restricted customer telemetry data be stored?", "doc_id": "security_handbook", "must_contain": "encrypted production bucket"},
+  {"id": "q11", "question": "How long is the probation period?", "doc_id": "onboarding_guide", "must_contain": "six months"},
+  {"id": "q12", "question": "How many vacation days do employees get per year?", "doc_id": "onboarding_guide", "must_contain": "25 days"},
+  {"id": "q13", "question": "How fast must on-call acknowledge a Severity 1 page?", "doc_id": "incident_response", "must_contain": "within 5 minutes"},
+  {"id": "q14", "question": "When must a postmortem be published after a major incident?", "doc_id": "incident_response", "must_contain": "five business days"}
+]
